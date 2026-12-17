@@ -1,0 +1,15 @@
+﻿venv/
+node_modules/
+hadoop/
+models/
+stream/
+outputs/
+rapport/*.docx
+data/
+data/*.csv
+data/*.parquet/
+__pycache__/
+
+.ipynb_checkpoints/
+stream_notebook/
+outputs/notebook/

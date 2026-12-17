@@ -1,0 +1,11 @@
+{
+  "name": "projet-trafic-report",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:report": "node rapport/build_report.js"
+  },
+  "dependencies": {
+    "docx": "^9.17.0"
+  }
+}
